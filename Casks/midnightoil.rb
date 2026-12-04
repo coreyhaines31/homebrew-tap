@@ -1,6 +1,6 @@
 cask "midnightoil" do
-  version "1.7.6"
-  sha256 "f704299253f2e7051ec13680e35899a7c9030b8367a70e0ef41709ee71752988"
+  version "1.7.7"
+  sha256 "e5d6e0b16b046a8ade2604356dabec303b665cff9734ce193e14fea51c67e75d"
 
   url "https://github.com/coreyhaines31/midnightoil/releases/download/v#{version}/MidnightOil-#{version}.dmg"
   name "Midnight Oil"
