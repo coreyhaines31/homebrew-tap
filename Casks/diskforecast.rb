@@ -1,6 +1,6 @@
 cask "diskforecast" do
-  version "1.11.1"
-  sha256 "5cdcb4f5b2608afad1e7f18d6fa6e6a59b48369138795344eb4a55c0a2050f31"
+  version "1.12.0"
+  sha256 "d1fed61876d4e24e4079d744262fbac0f97a4cc8a06e386065c0cde5dd1dde6a"
 
   url "https://github.com/coreyhaines31/diskforecast/releases/download/v#{version}/DiskForecast-#{version}.dmg"
   name "Disk Forecast"
