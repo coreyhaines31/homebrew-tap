@@ -1,6 +1,6 @@
 cask "greenroom" do
-  version "1.16.0"
-  sha256 "13c7a86e9e3aabf71e8f130f64e1b5986480c938a2e8ec40701e0f8161e31e79"
+  version "1.16.1"
+  sha256 "41f153a3acd3a9f57b26bf3a6563955a6bc9be5881936aec28cd1a2d2dfcf8ce"
 
   url "https://github.com/coreyhaines31/greenroom/releases/download/v#{version}/GreenRoom-#{version}.dmg"
   name "Green Room"
