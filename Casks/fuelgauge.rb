@@ -1,6 +1,6 @@
 cask "fuelgauge" do
-  version "1.12.1"
-  sha256 "3af178f3e3c71283832e4dd7e8ac7a96eed061717138525fac71e571bc9b829a"
+  version "1.12.2"
+  sha256 "642290c11e1acefe60b0e589a5d82be266f7c667bd85e2997b2795a1b10a5d22"
 
   url "https://github.com/coreyhaines31/fuelgauge/releases/download/v#{version}/FuelGauge-#{version}.dmg"
   name "Fuel Gauge"
