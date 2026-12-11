@@ -1,6 +1,6 @@
 cask "killcord" do
-  version "0.4.2"
-  sha256 "6d72a2f188d50d56f6e8ac79b87b6925d44977bade83f39750cbd18b2cdeafb9"
+  version "0.5.0"
+  sha256 "7c39d8e0d06c1a1bfe157bfc185a096befdf266aaf5afcaa18bc70b7d178c972"
 
   url "https://github.com/coreyhaines31/killcord/releases/download/v#{version}/KillCord-#{version}.dmg"
   name "Kill Cord"
